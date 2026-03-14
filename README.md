@@ -1,13 +1,12 @@
-# Python Lambda
+# Python lambda
 
 ## 启动
 
 ```bash
-python lambda_demo.py
+python python-lambda-demo/*.py
 ```
 
-## Lambda
+## 教程
 
-```python
-add = lambda x, y: x + y
-```
+Python lambda 示例。
+
